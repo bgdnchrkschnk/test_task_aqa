@@ -60,3 +60,4 @@ dmypy.json
 
 # Profiling data
 .prof
+locust_report.html
